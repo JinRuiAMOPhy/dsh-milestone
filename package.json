@@ -1,0 +1,30 @@
+{
+  "name": "dsh-milestone",
+  "version": "0.1.0",
+  "description": "Vim-style milestone bookmarks for DSH conversations: right-click a chat block to mark it, a named bookmark strip above the conversation, and @milestone references that carry the marked block into the model context.",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
